@@ -1,13 +1,13 @@
 Welcome to the BIDS wiki [[under construction]]
 
-Creating the BID Hierarchy 
+# Creating the BIDS Hierarchy 
 * BIDS hierarchy
- * Project/Subject/Session/Acquisition 
-  * Example: myProject/sub-01/ses-01/anat/
- * Project: can have any name
- * Subject: sub-<participant label>
- * Session: ses-<session label>
- * Acquisition: 'anat','fmri','dwi','meg','ieeg','eeg','derivatives','...' - this is the modality
+    * Project/Subject/Session/Acquisition 
+    * Example: myProject/sub-01/ses-01/anat/
+    * Project: can have any name
+    * Subject: sub-<participant label>
+    * Session: ses-<session label>
+    * Acquisition: 'anat','fmri','dwi','meg','ieeg','eeg','derivatives','...' - this is the modality
 
 # Starting with a subject
 * Create a Project/participants.tsv file
@@ -58,7 +58,7 @@ Examples for the particpants.tsv file:
 
 ## Matlab
 
-[[code]]
+```
 root_dir = 'MyRootDir';
 bidsProject = 'temp';
 bids_particpants_name = ['participants.tsv'];
@@ -69,7 +69,7 @@ sex = ['m';'f'];
 
 t = table(participant_id,age,sex);
 writetable(t,fullfile(root_dir,bidsProject,bids_particpants_name),'FileType','text','Delimiter','\t');
-[[/code]]
+```
 
 ## Excell
 * Create a file with the following columns (at least, for other values see... link to BIDS)
